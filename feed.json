@@ -1,5 +1,9 @@
 {
-  "message": null,
+  "message": {
+    "id": "mxti1zlc",
+    "text": "This is early access",
+    "at": 1797629272176
+  },
   "badges": {
     "1437842227496878081": [
       "meow"
