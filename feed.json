@@ -1,5 +1,9 @@
 {
-  "message": null,
+  "message": {
+    "id": "mxti1j8j",
+    "text": "Hello",
+    "at": 1797629250979
+  },
   "badges": {
     "1437842227496878081": [
       "meow"
